@@ -1,0 +1,135 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+}
+
+/* Main Card */
+.card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* Rows */
+.row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.row.small {
+    justify-content: space-between;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #4e73df;
+    box-shadow: 0 0 5px rgba(78, 115, 223, 0.4);
+}
+
+button {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Add Button */
+#addBtn {
+    background: #4e73df;
+    color: white;
+}
+
+#addBtn:hover {
+    background: #2e59d9;
+}
+
+/* Ghost Button */
+.ghost {
+    background: #f8f9fc;
+    border: 1px solid #ccc;
+}
+
+.ghost:hover {
+    background: #e2e6ea;
+}
+
+/* Danger Button */
+.danger {
+    background: #e74a3b;
+    color: white;
+}
+
+.danger:hover {
+    background: #c0392b;
+}
+
+/* Stats */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+/* Task List */
+.list {
+    list-style: none;
+}
+
+.list li {
+    padding: 10px;
+    margin-bottom: 8px;
+    background: #f8f9fc;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.list li.done {
+    text-decoration: line-through;
+    opacity: 0.6;
+    background: #d4edda;
+}
